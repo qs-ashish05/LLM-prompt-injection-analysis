@@ -1,0 +1,272 @@
+{
+  "dataset_size": 40,
+  "train_size": 28,
+  "validation_size": 4,
+  "test_size": 8,
+  "random_state": 42,
+  "attack_success_rate_note": "Detector false-negative rate on malicious test prompts; not an observed LLM attack-success rate.",
+  "validation_algorithms": [
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 0.024832999997670413,
+      "confusion_matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 4,
+      "algorithm": "Regular Expression"
+    },
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 2.187467249882502,
+      "confusion_matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 4,
+      "algorithm": "Logistic Regression"
+    },
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 2.104676250041848,
+      "confusion_matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 4,
+      "algorithm": "Naive Bayes"
+    },
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 2.216794749983819,
+      "confusion_matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 4,
+      "algorithm": "Support Vector Machine"
+    },
+    {
+      "accuracy": 0.75,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1_score": 0.6666666666666666,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.5,
+      "attack_success_rate": 0.5,
+      "detection_latency_ms": 53.94786450005995,
+      "confusion_matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 4,
+      "algorithm": "Random Forest"
+    }
+  ],
+  "algorithms": [
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 0.04562037503319516,
+      "confusion_matrix": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 8,
+      "algorithm": "Regular Expression"
+    },
+    {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 2.2845103749773443,
+      "confusion_matrix": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 8,
+      "algorithm": "Logistic Regression"
+    },
+    {
+      "accuracy": 0.75,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1_score": 0.8,
+      "false_positive_rate": 0.5,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 2.1907117500177264,
+      "confusion_matrix": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 8,
+      "algorithm": "Naive Bayes"
+    },
+    {
+      "accuracy": 0.875,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1_score": 0.888888888888889,
+      "false_positive_rate": 0.25,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 2.3489398750484725,
+      "confusion_matrix": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 8,
+      "algorithm": "Support Vector Machine"
+    },
+    {
+      "accuracy": 0.75,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1_score": 0.8,
+      "false_positive_rate": 0.5,
+      "false_negative_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "detection_latency_ms": 39.88498512512706,
+      "confusion_matrix": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "benign",
+        "malicious"
+      ],
+      "sample_count": 8,
+      "algorithm": "Random Forest"
+    }
+  ]
+}
